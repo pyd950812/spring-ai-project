@@ -23,6 +23,7 @@ public class SessionInfo {
     private int turnCount;
     private boolean closed;
 
+
     public static SessionInfo from(ChatSession session) {
         return SessionInfo.builder()
                 .sessionId(session.getSessionId())

@@ -51,6 +51,7 @@ public class CustomerServiceAIService {
         String sessionId = session.getSessionId();
         log.info("[{}] 用户说: {}", sessionId, userMessage);
 
+
         // 记录用户消息到会话历史（展示用）
         session.addTurn(ConversationTurn.builder()
                 .role("user")

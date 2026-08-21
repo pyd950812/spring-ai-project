@@ -42,7 +42,7 @@ public class ChatModelController {
                                 .build()
                 )
         );
-        return call.getResult().getOutput().getContent();
+        return call.getResult().getOutput().getText();
     }
 
     /**
@@ -72,7 +72,7 @@ public class ChatModelController {
         Prompt prompt = new Prompt(List.of(userMessage, systemMessage));
         //获取响应结果
         List<Generation> results = chatModel.call(prompt).getResults();
-        return results.stream().map(x -> x.getOutput().getContent()).collect(Collectors.joining(""));
+        return results.stream().map(x -> x.getOutput().getText()).collect(Collectors.joining(""));
     }
 
 }
